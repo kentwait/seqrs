@@ -1,0 +1,22 @@
+[package]
+name = "seqrs"
+version = "0.1.0"
+edition = "2024"
+
+[lib]
+name = "seqrs"
+crate-type = ["rlib"]
+
+[dependencies]
+
+[dev-dependencies]
+cargo-tarpaulin = "0.33.0"
+criterion = { version = "0.7", features = ["html_reports"] }
+
+[[bench]]
+name = "byte_chunk_bench"
+harness = false
+
+[[bench]]
+name = "nucseq_bench"
+harness = false
